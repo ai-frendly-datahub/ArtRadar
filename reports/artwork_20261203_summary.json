@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "category": "artwork",
+  "article_count": 200,
+  "source_count": 2,
+  "matched_count": 107,
+  "top_entities": [
+    {
+      "name": "Medium",
+      "count": 51
+    },
+    {
+      "name": "Artist",
+      "count": 37
+    },
+    {
+      "name": "ArtworkType",
+      "count": 24
+    },
+    {
+      "name": "Period",
+      "count": 19
+    },
+    {
+      "name": "CollectionChange",
+      "count": 2
+    },
+    {
+      "name": "MarketSignal",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "Art Institute of Chicago": 160,
+    "Metropolitan Museum": 40
+  },
+  "generated_at": "2026-12-02T20:25:49.825130+00:00"
+}
