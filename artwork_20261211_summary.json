@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "category": "artwork",
+  "article_count": 200,
+  "source_count": 2,
+  "matched_count": 65,
+  "top_entities": [
+    {
+      "name": "Medium",
+      "count": 42
+    },
+    {
+      "name": "ArtworkType",
+      "count": 22
+    },
+    {
+      "name": "Artist",
+      "count": 3
+    },
+    {
+      "name": "Period",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "Art Institute of Chicago": 121,
+    "Metropolitan Museum": 79
+  },
+  "generated_at": "2026-12-11T13:57:33.861292+00:00"
+}
