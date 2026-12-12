@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12",
+  "category": "art",
+  "article_count": 200,
+  "source_count": 19,
+  "matched_count": 199,
+  "top_entities": [
+    {
+      "name": "ArtGeneral",
+      "count": 966
+    },
+    {
+      "name": "Topic",
+      "count": 177
+    },
+    {
+      "name": "Institution",
+      "count": 143
+    },
+    {
+      "name": "Genre",
+      "count": 49
+    },
+    {
+      "name": "Artist",
+      "count": 36
+    },
+    {
+      "name": "Market",
+      "count": 35
+    },
+    {
+      "name": "Period",
+      "count": 14
+    }
+  ],
+  "sources": {
+    "Art Institute of Chicago": 31,
+    "ArtDaily": 25,
+    "Apollo Magazine": 22,
+    "e-flux": 1,
+    "Tate": 21,
+    "서울옥션": 1,
+    "대림미술관": 1,
+    "국립중앙박물관": 11,
+    "리움미술관": 1,
+    "아르코미술관": 4,
+    "데일리아트": 20,
+    "월간미술": 24,
+    "Metropolitan Museum": 12,
+    "Artnet News": 7,
+    "Guggenheim": 1,
+    "ARTnews": 10,
+    "Artforum": 3,
+    "The Art Newspaper": 4,
+    "Colossal": 1
+  },
+  "generated_at": "2026-12-12T13:55:39.615328+00:00"
+}
